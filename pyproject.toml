@@ -1,7 +1,7 @@
 [project]
 name = "kggl"
 authors = [
-    { name = "kggl", email = "info@kggeniuslabs.com"}
+    { name = "kggl", email = "info@kggeniuslans.com"}
 ]
 description = "kggl"
 requires-python = ">=3.10"

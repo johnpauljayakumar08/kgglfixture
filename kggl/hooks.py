@@ -1,8 +1,8 @@
 app_name = "kggl"
-app_title = "Kggl"
+app_title = "kggl"
 app_publisher = "kggl"
 app_description = "kggl"
-app_email = "info@kggeniuslabs.com"
+app_email = "info@kggeniuslans.com"
 app_license = "mit"
 
 # Apps
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "kggl",
 # 		"logo": "/assets/kggl/logo.png",
-# 		"title": "Kggl",
+# 		"title": "kggl",
 # 		"route": "/kggl",
 # 		"has_permission": "kggl.api.permission.has_app_permission"
 # 	}
