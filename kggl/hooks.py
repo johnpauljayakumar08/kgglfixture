@@ -1,3 +1,4 @@
+
 app_name = "kggl"
 app_title = "kggl"
 app_publisher = "kggl"
@@ -247,3 +248,23 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+fixtures = [
+    "Custom Field",
+    "Property Setter",
+  "Client Script",
+    "Server Script",
+   "Workflow",
+    "Workflow State",
+    "Workflow Action Master",
+    "Print Format",
+    "Report",
+    "Workspace",
+    "Custom HTML Block",
+    "Web Page",
+    "Web Form",
+    "Notification",
+    "Email Template",
+    "Letter Head",
+    "Translation",
+    "Role Profile",
+]

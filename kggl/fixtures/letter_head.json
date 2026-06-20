@@ -1,0 +1,25 @@
+[
+ {
+  "align": "Left",
+  "content": "<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n<title>Classic Foundry Header</title>\n\n<!-- MAIN HEADER -->\n<div style='width:100%;\n    display:flex;\n    justify-content:space-between;\n    align-items:center;\n    padding:0 12px;\n    margin:0;\n    font-family:\"Times New Roman\", serif;\n    background:#fff;\n    box-sizing:border-box;'>\n\n    <!-- LEFT LOGO -->\n<div style=\"width:220px;\n    display:flex;\n    justify-content:center;\n    align-items:center;\n    height:125px;\">\n    <img src=\"/files/Screenshot 2026-04-29 172231.png\" alt=\"Logo\" style=\"width:175px;\n            height:auto;\n            display:block;\">\n</div>\n\n    <!-- CENTER CONTENT -->\n    <div style=\"flex:1;\n        padding-left:8px;\n        line-height:1.05;\n        display:flex;\n        flex-direction:column;\n        justify-content:center;\n        height:125px;\">\n\n        <!-- COMPANY NAME -->\n        <div style=\"font-size:16px;\n            font-weight:bold;\n            color:#0057a8;\n            text-transform:uppercase;\n            text-decoration:underline;\n            letter-spacing:0.3px;\n            line-height:1.05;\">\n            CLASSIC &nbsp; FOUNDRY &nbsp; MACHINERIES &nbsp; AND <br>\n            AUTOMATION\n        </div>\n\n        <!-- ADDRESS -->\n        <div style=\"margin-top:3px;\n            font-size:15px;\n            font-weight:bold;\n            color:#ff6600;\">\n            2/307 ,J.AUTO NAGAR,KUTTAIYUR,\n        </div>\n\n        <div style=\"margin-top:1px;\n            font-size:15px;\n            font-weight:bold;\n            color:#ff6600;\">\n            KARAMADAI,\n        </div>\n\n        <div style=\"margin-top:1px;\n            font-size:15px;\n            font-weight:bold;\n            color:#ff6600;\">\n            COIMBATORE-641104.\n        </div>\n\n        <!-- GST -->\n        <div style=\"margin-top:1px;\n            font-size:15px;\n            font-weight:bold;\">\n        <span style=\"color:#486799;\">\n            GSTIN:\n        </span>\n\n        <span style=\"color:#ff6600;\">\n            33AAUFC2552M1Z3\n        </span>\n    </div>\n\n        <!-- EMAIL -->\n        <div style=\"margin-top:1px;\n            font-size:15px;\n            font-weight:bold;\n            color:#000;\">\n            E-Mail:\n            <span style=\"color:#00a2ff;\">\n                info@classicfoundrymachineries.in\n            </span>\n        </div>\n\n        <!-- PHONE -->\n        <div style=\"margin-top:1px;\n            font-size:15px;\n            font-weight:bold;\n            color:#ff6600;\">\n            Phone: +91 9585625135\n        </div>\n\n    </div>\n\n<!-- RIGHT LOGO -->\n\n\n</div>",
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Letter Head",
+  "footer": "<!-- FOOTER -->\n\n<div style='width:100%;\n    margin-top:20px;\n    text-align:center;\n    font-family:\"Times New Roman\", serif;'>\n\n    <!-- TOP BORDER LINE -->\n\n    <!-- TOP BORDER LINE -->\n\n<div style=\"width:100%;\n    height:3px;\n    background-color:#5a1f1f;\n    display:block;\n    margin-bottom:4px;\"></div>\n    <!-- MAIN FOOTER TEXT -->\n\n    <div style=\"font-size:14px;\n        font-weight:bold;\n        color:#ff6600;\n        text-transform:uppercase;\n        margin-top:2px;\">\n\n        MANUFACTURES &amp; SUPPLIERS OF ALL FOUNDRY EQUIPMENTS AND SPARES\n\n    </div>\n\n    <!-- WEBSITE -->\n\n    <div style=\"font-size:14px;\n        font-weight:bold;\n        color:#000;\n        margin-top:2px;\">\n\n        WEBSITE:\n        \n        <span style=\"font-weight:bold;\">\n\n            www.classicfoundrymachineries.in\n\n        </span>\n\n    </div>\n\n</div>",
+  "footer_align": "Left",
+  "footer_image": null,
+  "footer_image_height": 0.0,
+  "footer_image_width": 0.0,
+  "footer_script": null,
+  "footer_source": "HTML",
+  "header_script": null,
+  "image": null,
+  "image_height": 0.0,
+  "image_width": 0.0,
+  "is_default": 1,
+  "letter_head_name": "Classic LetterHead",
+  "modified": "2026-05-21 18:25:49.444434",
+  "name": "Classic LetterHead",
+  "source": "HTML"
+ }
+]

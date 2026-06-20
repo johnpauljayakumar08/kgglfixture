@@ -1,0 +1,82 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2025-05-13 09:51:01.687764",
+  "name": "Leave Approval Notification",
+  "response": "<h1>Leave Application Notification</h1>\n<h3>Details:</h3>\n\n\t<table class=\"table table-bordered small\" style=\"max-width: 500px;\">\n\t\t<tr>\n\t\t\t<td>Employee</td>\n\t\t\t<td>{{employee_name}}</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Leave Type</td>\n\t\t\t<td>{{leave_type}}</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>From Date</td>\n\t\t\t<td>{{from_date}}</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>To Date</td>\n\t\t\t<td>{{to_date}}</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Status</td>\n\t\t\t<td>{{status}}</td>\n\t\t</tr>\n\t</table>\n\n\t{% set doc_link = frappe.utils.get_url_to_form('Leave Application', name) %}\n\n\t<br><br>\n\t<a class=\"btn btn-primary\" href=\"{{ doc_link }}\" target=\"_blank\">{{ _('Open Now') }}</a>",
+  "response_html": null,
+  "subject": "Leave Approval Notification",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2025-05-13 09:51:01.693828",
+  "name": "Leave Status Notification",
+  "response": "<h1>Leave Application Notification</h1>\n<h3>Details:</h3>\n\n\t<table class=\"table table-bordered small\" style=\"max-width: 500px;\">\n\t\t<tr>\n\t\t\t<td>Employee</td>\n\t\t\t<td>{{employee_name}}</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Leave Type</td>\n\t\t\t<td>{{leave_type}}</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>From Date</td>\n\t\t\t<td>{{from_date}}</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>To Date</td>\n\t\t\t<td>{{to_date}}</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>Status</td>\n\t\t\t<td>{{status}}</td>\n\t\t</tr>\n\t</table>\n\n\t{% set doc_link = frappe.utils.get_url_to_form('Leave Application', name) %}\n\n\t<br><br>\n\t<a class=\"btn btn-primary\" href=\"{{ doc_link }}\" target=\"_blank\">{{ _('Open Now') }}</a>",
+  "response_html": null,
+  "subject": "Leave Status Notification",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2025-05-13 09:51:01.700767",
+  "name": "Interview Reminder",
+  "response": "<h1>Interview Reminder</h1>\n\n<p>\n\tInterview: {{name}} is scheduled on {{scheduled_on}} from {{from_time}} to {{to_time}}\n</p>\n",
+  "response_html": null,
+  "subject": "Interview Reminder",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2025-05-13 09:51:01.705925",
+  "name": "Interview Feedback Reminder",
+  "response": "<h1>Interview Feedback Reminder</h1>\n\n<p>\n\tInterview Feedback for Interview {{ name }} is not submitted yet. Please submit your feedback. Thank you, good day!\n</p>\n",
+  "response_html": null,
+  "subject": "Interview Feedback Reminder",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2025-05-13 09:51:01.710910",
+  "name": "Exit Questionnaire Notification",
+  "response": "<h2>Exit Questionnaire</h2>\n<br>\n\n<p>\n\tDear {{ employee_name }},\n\t<br><br>\n\n\tThank you for the contribution you have made during your time at {{ company }}. We value your opinion and welcome the feedback on your experience working with us.\n\tRequest you to take out a few minutes to fill up this Exit Questionnaire.\n\n\t{% set web_form = frappe.db.get_value('HR Settings', 'HR Settings', 'exit_questionnaire_web_form') %}\n\t{% set web_form_link = frappe.utils.get_url(uri=frappe.db.get_value('Web Form', web_form, 'route')) %}\n\n\t<br><br>\n\t<a class=\"btn btn-primary\" href=\"{{ web_form_link }}\" target=\"_blank\">{{ _('Submit Now') }}</a>\n</p>\n",
+  "response_html": null,
+  "subject": "Exit Questionnaire Notification",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2025-05-13 09:54:34.152839",
+  "name": "Dispatch Notification",
+  "response": "<h1>Dispatch Notification</h1>\n<h3>Details:</h3>\n<table class=\"table table-bordered small\" style=\"max-width: 500px;\">\n    <tbody>\n        <tr>\n            <td>Customer's Name</td>\n            <td>{{ customer }}</td>\n        </tr>\n        <tr>\n            <td>Contact's Name</td>\n            <td>{{ first_name }} {{ last_name }}</td>\n        </tr>\n        <tr>\n            <td>Address Name</td>\n            <td>{{ address }}</td>\n        </tr>\n        <tr>\n            <td>Address Details</td>\n            <td>{{ customer_address }}</td>\n        </tr>\n        <tr>\n            <td>Order Number</td>\n            <td>{{ delivery_note }}</td>\n        </tr>\n        <tr>\n            <td>Order Total</td>\n            <td>{{ grand_total }}</td>\n        </tr>\n        <tr>\n            <td>Departure Time</td>\n            <td>{{ departure_time }}</td>\n        </tr>\n        <tr>\n            <td>Estimated Arrival</td>\n            <td>{{ estimated_arrival }}</td>\n        </tr>\n        <tr>\n            <td>Driver's Name</td>\n            <td>{{ driver_name }}</td>\n        </tr>\n        <tr>\n            <td>Driver's Number</td>\n            <td>{{ cell_number }}</td>\n        </tr>\n        <tr>\n            <td>Vehicle Number</td>\n            <td>{{ vehicle }}</td>\n        </tr>\n    </tbody>\n</table>\n",
+  "response_html": null,
+  "subject": "Your order is out for delivery!",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2026-06-02 10:25:40.327196",
+  "name": "Welcome Mail",
+  "response": null,
+  "response_html": "<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"UTF-8\">\n<title>New Account Creation - CLASSIC FOUNDRY MACHINERIES AND AUTOMATION</title>\n</head>\n<body style=\"margin:0; padding:0; font-family: Arial, sans-serif; background-color:#f4f7f6;\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:20px 0;\">\n <tr>\n   <td align=\"center\">\n     <table border=\"0\" cellpadding=\"20\" cellspacing=\"0\" width=\"600\" style=\"background-color:; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1);\">\n       \n       <!-- Header -->\n       <tr>\n         <td align=\"center\" style=\"background-color:#fde204; color:black; font-size:20px; font-weight:bold; border-radius:8px 8px 0 0;\">\n           CLASSIC FOUNDRY MACHINERIES AND AUTOMATION\n         </td>\n       </tr>\n       \n       <!-- Body -->\n       <tr>\n         <td style=\"color:#333333; font-size:15px; line-height:1.6;\">\n           <p>Dear {{ first_name }}{% if last_name %} {{ last_name }}{% endif %},</p>\n           \n           <p>Welcome to <b>CLASSIC FOUNDRY MACHINERIES AND AUTOMATION</b>! 🎉</p>\n           \n           <p>Your account has been successfully created in our <b>ERP Software</b>.</p>\n            {% set user_doc = frappe.get_doc(\"User\", user) %}\n           {% set emp = frappe.db.get_value(\"Employee\", {\"user_id\": user}, \"designation\") %}\n            <p>\n                <b>Login ID:</b> {{ user }}<br>\n                <b>Designation:</b> {{ emp or user_doc.role_profile_name or \"Member\" }}\n            </p>\n\n           <p>To activate your account and set your password, please click the button below:</p>\n           \n           <p style=\"text-align:center;\">\n             <a\n               href=\"{{ link }}\"\n               target=\"_blank\"\n               style=\"background-color:#fde204; color:black; text-decoration:none; padding:12px 24px; border-radius:5px; font-weight:bold; display:inline-block;\">\n               Activate My Account\n             </a>\n           </p>\n\n           <p>Alternatively, you can copy and paste the following link into your browser:</p>\n           <p>\n             <a href=\"{{ link }}\" target=\"_blank\">\n               {{ link }}\n             </a>\n           </p>\n\n           <p>We’re excited to have you on board and look forward to supporting your journey! 💪</p>\n           <p><strong>Note:</strong> If the above link is not working, Please change the http://kovaitapes.kggeniuslabs.com with http://34.131.223.167:8001/</p>\n\n           <p>Best regards,<br>\n           <b>CLASSIC FOUNDRY MACHINERIES AND AUTOMATION</b></p>\n\n           <p style=\"font-size:13px; color:#666666;\">\n              For support, contact us at:\n             <a href=\"mailto:info@kggeniuslabs.com\" style=\"color:#fde204;\">info@kggeniuslabs.com\n              </a>\n           </p>\n         </td>\n       </tr>\n       \n       <!-- Footer -->\n       <tr>\n         <td align=\"center\" style=\"font-size:12px; color:#999999; border-top:1px solid #e0e0e0; padding-top:10px;\">\n           © 2026 CLASSIC FOUNDRY MACHINERIES AND AUTOMATION. All rights reserved.\n         </td>\n       </tr>\n\n     </table>\n   </td>\n </tr>\n</table>\n</body>\n</html>\n",
+  "subject": "New Account Creation – CLASSIC FOUNDRY MACHINERIES AND AUTOMATION ERP",
+  "use_html": 1
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2026-06-02 10:28:44.015567",
+  "name": "Rest Password",
+  "response": null,
+  "response_html": "<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"UTF-8\">\n<title>Reset Password – CLASSIC FOUNDRY MACHINERIES AND AUTOMATION</title>\n</head>\n<body style=\"margin:0; padding:0; font-family: Arial, sans-serif; background-color:#f4f7f6;\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:20px 0;\">\n <tr>\n   <td align=\"center\">\n     <table border=\"0\" cellpadding=\"20\" cellspacing=\"0\" width=\"600\" style=\"background-color:#ffffff; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1);\">\n       \n       <!-- Header -->\n       <tr>\n         <td align=\"center\" style=\"background-color:#fde204; color:black; font-size:20px; font-weight:bold; border-radius:8px 8px 0 0;\">\n           CLASSIC FOUNDRY MACHINERIES AND AUTOMATION\n         </td>\n       </tr>\n       \n       <!-- Body -->\n       <tr>\n         <td style=\"color:#333333; font-size:15px; line-height:1.6;\">\n           <p>Dear {{ first_name }}{% if last_name %} {{ last_name }}{% endif %},</p>\n\n           <p>\n             We received a request to reset the password for your\n             <b>CLASSIC FOUNDRY MACHINERIES AND AUTOMATION ERP Account</b>.\n           </p>\n\n           <p>To create a new password, please click the button below:</p>\n           \n           <p style=\"text-align:center;\">\n             <a\n               href=\"{{ link }}\"\n               target=\"_blank\"\n               style=\"background-color:#fde204; color:black; text-decoration:none; padding:12px 24px; border-radius:5px; font-weight:bold; display:inline-block;\">\n               Reset Password\n             </a>\n           </p>\n\n           <p>\n             Alternatively, you can copy and paste the following link into your browser:\n             <br>\n             <a href=\"{{ link }}\" target=\"_blank\">\n               {{ link }}\n             </a>\n           </p>\n\n           <p>\n             <b>Note:</b> If you did not request a password reset, please ignore this email.\n             Your account will remain secure.\n           </p>\n\n           <p>\n             Stay strong and keep pushing forward! 💪\n           </p>\n           \n           <p><strong>Note:</strong> If the above link is not working, Please change the http://kovaitapes.kggeniuslabs.com with http://34.131.223.167:8001/</p>\n\n           <p>\n             Best regards,<br>\n             <b>CLASSIC FOUNDRY MACHINERIES AND AUTOMATION Team</b>\n           </p>\n\n           <p style=\"font-size:13px; color:#666666;\">\n             Need help? Contact us at\n              <a href=\"mailto:info@kggeniuslabs.com\" style=\"color:black;\">info@kggeniuslabs.com</a>\n           </p>\n         </td>\n       </tr>\n       \n       <!-- Footer -->\n       <tr>\n         <td align=\"center\" style=\"font-size:12px; color:#999999; border-top:1px solid #e0e0e0; padding-top:10px;\">\n           © 2026 CLASSIC FOUNDRY MACHINERIES AND AUTOMATION. All rights reserved.\n         </td>\n       </tr>\n\n     </table>\n   </td>\n </tr>\n</table>\n</body>\n</html>\n",
+  "subject": "Reset Password – CLASSIC FOUNDRY MACHINERIES AND AUTOMATION",
+  "use_html": 1
+ }
+]
